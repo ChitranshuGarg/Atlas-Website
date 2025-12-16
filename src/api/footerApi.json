@@ -1,0 +1,17 @@
+[
+  {
+    "icon": "MdPlace",
+    "title": "Find me",
+    "details": "Ghaziabad, Uttar Pradesh"
+  },
+  {
+    "icon": "IoCallSharp",
+    "title": "Call me",
+    "details": "9105729942"
+  },
+  {
+    "icon": "TbMailPlus",
+    "title": "Reach me",
+    "details": "chitranshugarg0@gmail.com"
+  }
+]
